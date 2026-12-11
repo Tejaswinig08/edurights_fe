@@ -1,0 +1,677 @@
+/**
+ * 6 Original, Multi-Scene Interactive Animated Game Episodes
+ * Each episode is authored specifically for its real MongoDB module, covering
+ * every legal right in that module and pausing at story checkpoints for
+ * server-validated quiz questions (indices 0..9 of GET /modules/:slug/quiz).
+ */
+
+export const EPISODE_SCRIPTS = {
+  // =========================================================================
+  // EPISODE 1: MY SAFETY & IDENTITY
+  // Rights Covered: Right to Protection (POCSO 2012, JJ Act 2015, Child Labour Act 1986, Child Marriage Act 2006)
+  //               + Right to Identity (Births & Deaths Registration Act 1969)
+  // =========================================================================
+  "my-safety-and-identity": {
+    episodeTitle: "The Whispering Lanterns of Starlight Lane",
+    acts: [
+      {
+        id: "ep1-act1",
+        actLabel: "Scene 1: Starlight Lane",
+        environment: "street-lanterns",
+        biome: "safety-forest",
+        leftChar: "tara",
+        rightChar: "aarav",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "walking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "Tara and Pip stroll down Starlight Lane as golden lanterns flicker awake. Suddenly, their friend Aarav hurries up looking worried!",
+          },
+          {
+            type: "dialogue",
+            speaker: "aarav",
+            leftState: "idle",
+            rightState: "talking",
+            pipState: "curious",
+            text: "Aarav: 'Tara! Down near the corner stall, a young boy looks exhausted and is lifting heavy crates instead of going to school. Something feels wrong!'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "worried",
+            pipState: "curious",
+            text: "Tara kneels beside Pip and turns to YOU: 'Every child has the Right to Protection from violence, abuse, and harmful labour. Let's think carefully together!'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "Tara asks you: If a child ever feels unsafe, what should they do first?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "Vidya swoops down onto a lantern post! Why is harmful child labour unfair to children?" },
+          { type: "question", quizIndex: 3, speaker: "tara", promptIntro: "Aarav wants to help the boy without putting anyone in danger. What is the most responsible action?" },
+        ],
+      },
+      {
+        id: "ep1-act2",
+        actLabel: "Scene 2: The Safe Watchtower",
+        environment: "street-lanterns",
+        biome: "safety-forest",
+        leftChar: "tara",
+        rightChar: "teacher",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "teacher",
+            leftState: "idle",
+            rightState: "talking",
+            pipState: "happy",
+            text: "Ms. Asha: 'You did the right thing by telling a trusted adult, Aarav! Strong laws—like POCSO 2012, the Juvenile Justice Act 2015, and Child Labour Act 1986—protect every child.'",
+          },
+          { type: "discover", intro: "Explore Starlight Watchtower! Tap every glowing clue—and open the Cinema Crystal if you want to watch the video lesson." },
+          { type: "question", quizIndex: 1, speaker: "vidya", promptIntro: "Vidya unrolls a golden legal scroll: Which Indian law protects children specifically from sexual offences?" },
+          { type: "question", quizIndex: 4, speaker: "tara", promptIntro: "Tara looks kindly at you: True or False — Is a child EVER to blame for abuse or mistreatment done to them?" },
+        ],
+      },
+      {
+        id: "ep1-act3",
+        actLabel: "Scene 3: The Missing Star Scroll",
+        environment: "records-hall",
+        biome: "safety-forest",
+        leftChar: "tara",
+        rightChar: "meera",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "meera",
+            leftState: "walking",
+            rightState: "surprised",
+            pipState: "curious",
+            text: "Inside the Community Records Hall, baby Aarohi's big sister Meera is searching for a glowing scroll! 'We need baby Aarohi's official birth record for her identity!'",
+          },
+          {
+            type: "dialogue",
+            speaker: "vidya",
+            leftState: "idle",
+            rightState: "happy",
+            pipState: "curious",
+            text: "Vidya hoots wisely: 'Every child has the Right to Identity! Your name and official birth registration connect you to your rights and protect who you are.'",
+          },
+          { type: "question", quizIndex: 5, speaker: "tara", promptIntro: "Help Meera find the scroll! What is a vital part of every child's identity?" },
+          { type: "question", quizIndex: 6, speaker: "pip", promptIntro: "Pip taps the register book! Why is official birth registration so important?" },
+          { type: "question", quizIndex: 7, speaker: "vidya", promptIntro: "Which Indian Act provides the official framework for registering births and deaths?" },
+          { type: "minigame", intro: "Help Tara & Pip match each Safety & Identity situation to the exact legal protection!" },
+        ],
+      },
+      {
+        id: "ep1-act4",
+        actLabel: "Scene 4: Guardian's Gate",
+        environment: "records-hall",
+        biome: "safety-forest",
+        leftChar: "tara",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "gloop",
+            leftState: "idle",
+            rightState: "challenging",
+            pipState: "curious",
+            text: "Gloop the Puzzle Sprite pops out with golden confetti! 'Bravo, Explorer! Answer my final two guardian riddles to conquer Safety Forest!'",
+          },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "Gloop asks: Can anyone unfairly take your name and identity away from you?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "Final Guardian Riddle! Complete the promise of protection for every child:" },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // EPISODE 2: MY LIFE & WELL-BEING
+  // Rights Covered: Survival (Art 21), Health (NHM, Ayushman Bharat, Vaccination),
+  //                 Food & Nutrition (NFSA 2013, PM POSHAN), Clean Water & Sanitation (Jal Jeevan, Swachh Bharat)
+  // =========================================================================
+  "my-life-and-wellbeing": {
+    episodeTitle: "Voyage to the Sunlit Care Archipelago",
+    acts: [
+      {
+        id: "ep2-act1",
+        actLabel: "Scene 1: Care Centre Harbour",
+        environment: "care-harbour",
+        biome: "health-island",
+        leftChar: "tara",
+        rightChar: "meera",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "meera",
+            leftState: "walking",
+            rightState: "sad",
+            pipState: "curious",
+            text: "Tara and Pip sail into Coral Harbour! Their friend Meera sits outside the Care Centre looking pale and tired with a fever.",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "talking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "Tara: 'Oh no, Meera! Have you told a parent or visited the doctor yet? Under the Right to Survival and Health, every child deserves timely medical care!'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "Tara asks you: Which basic essentials are vital for a child's survival and healthy growth?" },
+          { type: "question", quizIndex: 1, speaker: "meera", promptIntro: "Meera asks weakly: What should a child do right away when they feel seriously unwell?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "Vidya points to the Constitution scroll: Which Article of India's Constitution protects life and personal liberty?" },
+        ],
+      },
+      {
+        id: "ep2-act2",
+        actLabel: "Scene 2: The Healing Beacon",
+        environment: "care-harbour",
+        biome: "health-island",
+        leftChar: "tara",
+        rightChar: "teacher",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "teacher",
+            leftState: "idle",
+            rightState: "talking",
+            pipState: "happy",
+            text: "After seeing the doctor, Meera feels much brighter! Ms. Asha explains how public programmes like NHM, Ayushman Bharat, and vaccinations keep kids safe from illness.",
+          },
+          { type: "question", quizIndex: 3, speaker: "vidya", promptIntro: "Which major national mission supports public healthcare services across India?" },
+          { type: "question", quizIndex: 4, speaker: "tara", promptIntro: "Pip sees a clinic shield! How do vaccinations help protect children?" },
+          { type: "discover", intro: "Explore Care Island! Tap the Lighthouse, Orchard, and Pure Spring to uncover all survival & nutrition clues." },
+        ],
+      },
+      {
+        id: "ep2-act3",
+        actLabel: "Scene 3: Riya's Rainbow Lunchbox",
+        environment: "school-fountain",
+        biome: "health-island",
+        leftChar: "tara",
+        rightChar: "riya",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "riya",
+            leftState: "idle",
+            rightState: "talking",
+            pipState: "curious",
+            text: "Riya opens her lunchbox filled only with colourful crinkly snack packets. 'Wait—why do I always run out of energy before afternoon games?'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "surprised",
+            pipState: "happy",
+            text: "Tara smiles: 'Food isn't just for filling your tummy! Fruits, grains, pulses, and milk give your body real fuel—and PM POSHAN & NFSA 2013 protect nutrition!'",
+          },
+          { type: "question", quizIndex: 5, speaker: "tara", promptIntro: "Why is eating diverse nutritious food so important for growing children?" },
+          { type: "question", quizIndex: 6, speaker: "vidya", promptIntro: "Which Indian law provides a legal framework for food and nutritional security?" },
+          { type: "question", quizIndex: 7, speaker: "pip", promptIntro: "Pip eyes the lunch table! Which snack choice gives stronger energy for learning and play?" },
+          { type: "minigame", intro: "Pack the Healthy Explorer Kit! Choose every item that supports Health, Food & Clean Water." },
+        ],
+      },
+      {
+        id: "ep2-act4",
+        actLabel: "Scene 4: The Crystal Courtyard Fountain",
+        environment: "school-fountain",
+        biome: "health-island",
+        leftChar: "tara",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "gloop",
+            leftState: "idle",
+            rightState: "challenging",
+            pipState: "happy",
+            text: "At the school courtyard, students noticed the drinking-water fountain needed cleaning and told Ms. Asha right away! Gloop guards the crystal tap with two final questions:",
+          },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "Why are safe drinking water and clean hygiene vital at school and home?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "Final Island Riddle! Which mission focuses on providing safe drinking water across India?" },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // EPISODE 3: MY LEARNING & GROWTH
+  // Rights Covered: Right to Development (ICDS, NEP 2020, play/art/creativity)
+  //               + Right to Education (RTE Act 2009, ages 6–14, asking questions)
+  // =========================================================================
+  "my-learning-and-growth": {
+    episodeTitle: "The Mystery of the Locked Academy Gate",
+    acts: [
+      {
+        id: "ep3-act1",
+        actLabel: "Scene 1: The Creative Studio",
+        environment: "art-studio",
+        biome: "education-kingdom",
+        leftChar: "tara",
+        rightChar: "arjun",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "arjun",
+            leftState: "walking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "Tara and Pip enter the Sunlit Academy's Art & Science Studio! Young Rohan (with his sketchbook) wonders if drawing and sports are just a distraction from textbooks.",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "talking",
+            rightState: "surprised",
+            pipState: "happy",
+            text: "Tara grins: 'Wait a second! Growing up isn't only about getting taller or memorizing pages. Your Right to Development includes creativity, play, friendships, and confidence!'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "Tara asks you: What does a child's Right to Development truly include?" },
+          { type: "question", quizIndex: 1, speaker: "pip", promptIntro: "Pip bounces beside the paint easel! Which activities help support full development?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "Why is joyful play considered an essential part of healthy child development?" },
+          { type: "question", quizIndex: 3, speaker: "tara", promptIntro: "True or False — Can artistic creativity be an important part of a child's development?" },
+        ],
+      },
+      {
+        id: "ep3-act2",
+        actLabel: "Scene 2: Kabir Outside the Academy Gate",
+        environment: "school-gate",
+        biome: "education-kingdom",
+        leftChar: "tara",
+        rightChar: "kabir",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "kabir",
+            leftState: "walking",
+            rightState: "sad",
+            pipState: "curious",
+            text: "Walking toward the golden school gates, Tara spots Kabir clutching his worn notebook outside. 'I love reading, Tara... but my family is scared we can't afford elementary school fees.'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "surprised",
+            pipState: "cheering",
+            text: "Tara raises her compass brightly! 'Kabir, you don't have to give up school! India's Right to Education (RTE) framework protects your seat in class!'",
+          },
+          { type: "question", quizIndex: 4, speaker: "tara", promptIntro: "Which landmark Indian law guarantees free and compulsory education for children?" },
+          { type: "question", quizIndex: 5, speaker: "kabir", promptIntro: "Kabir asks eagerly: What does 'RTE' stand for?" },
+          { type: "question", quizIndex: 6, speaker: "vidya", promptIntro: "Which age group is directly covered under the RTE Act's free and compulsory education right?" },
+          { type: "discover", intro: "Tap the Academy Gate, Creativity Courtyard, and Vidya's Desk—or watch the Video Lesson inside the Cinema Crystal!" },
+        ],
+      },
+      {
+        id: "ep3-act3",
+        actLabel: "Scene 3: Inside the Sunlit Classroom",
+        environment: "art-studio",
+        biome: "education-kingdom",
+        leftChar: "kabir",
+        rightChar: "teacher",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "teacher",
+            leftState: "happy",
+            rightState: "talking",
+            pipState: "happy",
+            text: "Ms. Asha welcomes Kabir into class with open arms! 'In this academy, every child belongs—and asking curious questions is celebrated!'",
+          },
+          { type: "minigame", intro: "Unlock the Kingdom Pillars! Pair each learning concept with its policy or law." },
+          { type: "question", quizIndex: 7, speaker: "teacher", promptIntro: "Why is quality education so valuable for every child's future?" },
+        ],
+      },
+      {
+        id: "ep3-act4",
+        actLabel: "Scene 4: Golden Bell Tower",
+        environment: "school-gate",
+        biome: "education-kingdom",
+        leftChar: "tara",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "gloop",
+            leftState: "idle",
+            rightState: "challenging",
+            pipState: "curious",
+            text: "Gloop swings from the Golden Academy Bell! 'Two last questions before the bell rings for victory!'",
+          },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "Should students be encouraged to ask thoughtful questions while learning?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "What should a student do when they face a tough challenge in their school lessons?" },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // EPISODE 4: MY VOICE & FREEDOM
+  // Rights Covered: Right to Participation (UNCRC Art 12) + Freedom of Expression (Art 19(1)(a), UNCRC Art 13)
+  // =========================================================================
+  "my-voice-and-freedom": {
+    episodeTitle: "Festival of Echo Plaza",
+    acts: [
+      {
+        id: "ep4-act1",
+        actLabel: "Scene 1: The School Club Mystery",
+        environment: "club-hall",
+        biome: "voice-city",
+        leftChar: "tara",
+        rightChar: "teacher",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "teacher",
+            leftState: "walking",
+            rightState: "talking",
+            pipState: "happy",
+            text: "Welcome to Children's Voice City! Ms. Asha holds up a blank banner in the Club Hall: 'We want a new after-school club—and we want YOU, the students, to decide what it should be!'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "talking",
+            rightState: "happy",
+            pipState: "cheering",
+            text: "Tara smiles: 'Sports, art, music, science—everyone's ideas count! That is the Right to Participation under UNCRC Article 12.'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "What does the Right to Participation truly mean for children?" },
+          { type: "question", quizIndex: 1, speaker: "pip", promptIntro: "Pip listens carefully! What should you do when a classmate shares a different opinion?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "True or False — Should children be silenced from expressing their views on things that affect them?" },
+        ],
+      },
+      {
+        id: "ep4-act2",
+        actLabel: "Scene 2: Echo Plaza Stage",
+        environment: "echo-plaza",
+        biome: "voice-city",
+        leftChar: "arjun",
+        rightChar: "riya",
+        companion: "tara",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "arjun",
+            leftState: "talking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "On Echo Stage, Arjun wants a Space Science project, while Riya wants Wildlife Animals! They almost start talking over each other until Tara steps onto the stage.",
+          },
+          { type: "discover", intro: "Explore Echo Plaza! Tap the Echo Stage, Broadcast Tower, and School Ballot Box to gather Participation clues." },
+          { type: "question", quizIndex: 3, speaker: "vidya", promptIntro: "Which UNCRC article recognizes children's right to express views in matters affecting them?" },
+          { type: "question", quizIndex: 4, speaker: "tara", promptIntro: "Which scenario shows healthy, respectful student participation in action?" },
+        ],
+      },
+      {
+        id: "ep4-act3",
+        actLabel: "Scene 3: Respectful Broadcast",
+        environment: "echo-plaza",
+        biome: "voice-city",
+        leftChar: "tara",
+        rightChar: "arjun",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "happy",
+            pipState: "happy",
+            text: "Tara: 'Freedom of expression lets you share ideas, feelings, and questions—AND it comes with responsibility: never use words to bully or threaten anyone!'",
+          },
+          { type: "minigame", intro: "Build the Respectful Town Hall! Arrange the 4 steps of fair group decision-making from 1 to 4." },
+          { type: "question", quizIndex: 5, speaker: "tara", promptIntro: "What does the Right to Freedom of Expression empower children to do?" },
+          { type: "question", quizIndex: 6, speaker: "arjun", promptIntro: "Arjun smiles: When two friends disagree about a project idea, what is the best way forward?" },
+          { type: "question", quizIndex: 7, speaker: "vidya", promptIntro: "Which Indian Constitutional Article protects freedom of speech and expression?" },
+        ],
+      },
+      {
+        id: "ep4-act4",
+        actLabel: "Scene 4: Echo Bell Finale",
+        environment: "club-hall",
+        biome: "voice-city",
+        leftChar: "tara",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "gloop",
+            leftState: "idle",
+            rightState: "challenging",
+            pipState: "happy",
+            text: "Gloop rings the Echo Bell! 'Answer these final two voice-city questions to earn your Voice Champion crest!'",
+          },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "True or False — Does freedom of expression allow anyone to threaten or harm others?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "Which UNCRC article specifically recognizes children's freedom of expression?" },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // EPISODE 5: MY FAMILY, EQUALITY & INCLUSION
+  // Rights Covered: Family Care (JJ Act 2015), Equality (Art 14 & 15), Children with Disabilities (RPwD Act 2016)
+  // =========================================================================
+  "my-family-equality-and-inclusion": {
+    episodeTitle: "The Bridge of Belonging in Unity Village",
+    acts: [
+      {
+        id: "ep5-act1",
+        actLabel: "Scene 1: Safe Care Cottage",
+        environment: "village-bridge",
+        biome: "equality-village",
+        leftChar: "tara",
+        rightChar: "sara",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "sara",
+            leftState: "walking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "In Equality Village, Tara meets Sara outside Safe Care Cottage. Sara explains she couldn't safely stay at home for a while—so a trusted adult helped connect her with caring child protection.",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "talking",
+            rightState: "happy",
+            pipState: "happy",
+            text: "Tara: 'Every child deserves loving family care and safety! When a home isn't safe, the Juvenile Justice Act 2015 helps ensure proper care, health, and schooling.'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "What does safe, supportive family care provide to a child?" },
+          { type: "question", quizIndex: 1, speaker: "sara", promptIntro: "Sara asks: What should a child do if they do not feel safe at home?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "Which Indian law establishes care, protection, and support systems for children in need?" },
+        ],
+      },
+      {
+        id: "ep5-act2",
+        actLabel: "Scene 2: Golden Scales Plaza",
+        environment: "village-bridge",
+        biome: "equality-village",
+        leftChar: "tara",
+        rightChar: "vidya",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "vidya",
+            leftState: "idle",
+            rightState: "explaining",
+            pipState: "happy",
+            text: "Vidya lands atop the Golden Scales statue: 'Look at the balanced scales! Every child—regardless of gender, background, language, or disability—deserves equal respect!'",
+          },
+          { type: "discover", intro: "Explore Unity Village! Tap Safe Care Cottage, Golden Scales Plaza, and Accessible Unity Ramp (plus watch videos in the Cinema Crystal!)." },
+          { type: "question", quizIndex: 3, speaker: "vidya", promptIntro: "What does the Right to Equality mean in everyday life?" },
+          { type: "question", quizIndex: 4, speaker: "tara", promptIntro: "Which Constitutional Article guarantees equality before the law?" },
+          { type: "question", quizIndex: 5, speaker: "pip", promptIntro: "Pip spots an unfair rule! Which situation is an example of unfair discrimination?" },
+        ],
+      },
+      {
+        id: "ep5-act3",
+        actLabel: "Scene 3: Neha's Science Fair Stage",
+        environment: "science-stage",
+        biome: "equality-village",
+        leftChar: "tara",
+        rightChar: "neha",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "neha",
+            leftState: "walking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "At the Science Fair stage, Neha rolls up in her wheelchair with her volcano experiment—but steep wooden steps block her way! 'Wait... can I still join the fair?'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "happy",
+            pipState: "cheering",
+            text: "Tara & Pip quickly rally Ms. Asha and classmates to place a smooth sky-blue ramp! 'Inclusion means removing barriers so Neha shines right beside her friends!'",
+          },
+          { type: "question", quizIndex: 6, speaker: "neha", promptIntro: "True or False — Should a child's disability ever deny them opportunities to learn and shine?" },
+          { type: "question", quizIndex: 7, speaker: "tara", promptIntro: "Should a child using a wheelchair be left out of school activities just because of stairs?" },
+          { type: "minigame", intro: "Balance the Golden Scales! Connect each equality right to its legal pillar." },
+        ],
+      },
+      {
+        id: "ep5-act4",
+        actLabel: "Scene 4: Unity Celebration Gate",
+        environment: "science-stage",
+        biome: "equality-village",
+        leftChar: "neha",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "gloop",
+            leftState: "cheering",
+            rightState: "challenging",
+            pipState: "cheering",
+            text: "Neha's volcano erupts in golden sparkles! Gloop raises the final gate: 'Two final inclusion riddles to earn the Equality Hero badge!'",
+          },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "What does true inclusion mean in schools and communities?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "Which Indian law protects the rights, dignity, and accessibility of persons with disabilities?" },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // EPISODE 6: MY PLAY & PRIVACY
+  // Rights Covered: Right to Play & Recreation (UNCRC Art 31, NEP 2020)
+  //               + Right to Privacy (DPDP Act 2023, passwords & digital safety)
+  // =========================================================================
+  "my-play-and-privacy": {
+    episodeTitle: "Kites & the Crystal Password Vault",
+    acts: [
+      {
+        id: "ep6-act1",
+        actLabel: "Scene 1: Sky-High Kite Meadow",
+        environment: "kite-meadow",
+        biome: "play-mountains",
+        leftChar: "tara",
+        rightChar: "riya",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "riya",
+            leftState: "walking",
+            rightState: "worried",
+            pipState: "curious",
+            text: "High up on Kite Meadow, Riya sits surrounded by flashcards while kites soar overhead. 'I thought playing badminton was a waste of time... shouldn't I only study?'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "happy",
+            pipState: "cheering",
+            text: "Tara laughs warmly as Pip chases a ribbon kite: 'Play is NOT a waste of time! UNCRC Article 31 protects your Right to Play, Rest & Recreation—it boosts teamwork and joy!'",
+          },
+          { type: "question", quizIndex: 0, speaker: "tara", promptIntro: "Why is play and recreation so important for children?" },
+          { type: "question", quizIndex: 1, speaker: "riya", promptIntro: "Riya grabs her badminton racket! Which activity is a great example of healthy recreation?" },
+          { type: "question", quizIndex: 2, speaker: "vidya", promptIntro: "Which UNCRC Article specifically recognizes children's right to rest, leisure, and play?" },
+          { type: "question", quizIndex: 3, speaker: "pip", promptIntro: "True or False — Children need healthy rest and sleep just as much as study and activities." },
+          { type: "question", quizIndex: 4, speaker: "riya", promptIntro: "What valuable life skills can children learn by playing team sports together?" },
+        ],
+      },
+      {
+        id: "ep6-act2",
+        actLabel: "Scene 2: The Crystal Password Vault",
+        environment: "crystal-vault",
+        biome: "play-mountains",
+        leftChar: "tara",
+        rightChar: "aanya",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "aanya",
+            leftState: "idle",
+            rightState: "surprised",
+            pipState: "curious",
+            text: "Inside the Twilight Observatory, Aanya's tablet pings loudly! 'Whoa, Tara! A stranger online just messaged: Send me your password and home address for a mystery prize!'",
+          },
+          {
+            type: "dialogue",
+            speaker: "tara",
+            leftState: "pointing",
+            rightState: "worried",
+            pipState: "oops",
+            text: "Tara gasps! 'Stop right there, Aanya! Think before you share! Passwords, home addresses, and personal photos belong inside the Crystal Privacy Vault!'",
+          },
+          { type: "discover", intro: "Explore Play & Privacy Peaks! Inspect the Kite Meadow, Crystal Password Vault, and Adult Guardian Bell!" },
+          { type: "question", quizIndex: 5, speaker: "aanya", promptIntro: "Which kinds of personal information should normally be kept private?" },
+          { type: "question", quizIndex: 6, speaker: "tara", promptIntro: "If someone online asks for your password, what should you do immediately?" },
+          { type: "question", quizIndex: 7, speaker: "pip", promptIntro: "Pip checks the vault lock! Which habit is a smart online safety rule?" },
+        ],
+      },
+      {
+        id: "ep6-act3",
+        actLabel: "Scene 3: Vault Guardian Challenge",
+        environment: "crystal-vault",
+        biome: "play-mountains",
+        leftChar: "aanya",
+        rightChar: "gloop",
+        companion: "pip",
+        steps: [
+          {
+            type: "dialogue",
+            speaker: "aanya",
+            leftState: "happy",
+            rightState: "idle",
+            pipState: "cheering",
+            text: "Aanya blocks the suspicious account and tells her parents! Now Gloop opens the Vault Mini-Game and final lock!",
+          },
+          { type: "minigame", intro: "Guard the Crystal Privacy Vault! Select ONLY the habits that protect Play & Privacy." },
+          { type: "question", quizIndex: 8, speaker: "gloop", promptIntro: "True or False — Should you always think carefully before sharing personal details online?" },
+          { type: "question", quizIndex: 9, speaker: "gloop", promptIntro: "Final Vault Lock! Which Indian law establishes a legal framework protecting digital personal data?" },
+        ],
+      },
+    ],
+  },
+};

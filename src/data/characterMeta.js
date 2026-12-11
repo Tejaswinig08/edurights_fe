@@ -1,0 +1,15 @@
+export const CHARACTER_META = {
+  tara: { name: "Tara", role: "Explorer Guide", accent: "#0F766E" },
+  pip: { name: "Pip", role: "Star-Fox Companion", accent: "#E11D48" },
+  vidya: { name: "Vidya", role: "Wise Owl Scholar", accent: "#0284C7" },
+  gloop: { name: "Gloop", role: "Puzzle Guardian", accent: "#0369A1" },
+  aarav: { name: "Aarav", role: "Young Adventurer", accent: "#0F766E" },
+  kabir: { name: "Kabir", role: "Curious Student", accent: "#0284C7" },
+  meera: { name: "Meera", role: "Island Friend", accent: "#E11D48" },
+  riya: { name: "Riya", role: "Badminton Star", accent: "#2E86DE" },
+  arjun: { name: "Arjun", role: "Class Speaker", accent: "#D97706" },
+  neha: { name: "Neha", role: "Science Explorer", accent: "#0284C7" },
+  sara: { name: "Sara", role: "Village Friend", accent: "#0F766E" },
+  aanya: { name: "Aanya", role: "Digital Detective", accent: "#E11D48" },
+  teacher: { name: "Ms. Asha", role: "Kind Teacher", accent: "#1E293B" },
+};
